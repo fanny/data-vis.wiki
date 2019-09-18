@@ -1,5 +1,8 @@
 # Resources
 
+`data viz in general`
+- [IBM Data Viz](https://www.ibm.com/design/v1/language/experience/data-visualization)
+
 `visual encoding`
   - [target process - visual enconding](https://www.targetprocess.com/articles/visual-encoding/)
 
