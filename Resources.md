@@ -10,4 +10,4 @@
 `react inspirations`
  - [Recharts](https://github.com/recharts/recharts) *Based on d3*
  - [Uber dataviz](https://github.com/recharts/recharts)
- - []
+ - [Victory](https://github.com/FormidableLabs/victory)
