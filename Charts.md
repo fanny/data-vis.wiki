@@ -23,7 +23,14 @@ Gráficos de Linha são bastante utilizados quando deseja-se fazer comparativos 
 - [DataViz Catalogue - LineChart](https://datavizcatalogue.com/methods/line_graph.html)
 - [IBMVis - LineChart](https://www.ibm.com/design/v1/language/experience/data-visualization/chart-models/linechart/)
 - [VisualizationUniverse - LineChart](http://visualizationuniverse.com/charts/line-chart)
+- [Example with similars and use cases](https://depictdatastudio.com/charts/line/)
 
 ### Leituras - Café com Leite
 - [Baselines](https://eagereyes.org/basics/baselines)
 - [Mirrored line chart](https://eagereyes.org/blog/2014/the-mirrored-line-chart-is-a-bad-idea)
+
+
+
+
+### General Charts
+[Journalism Courses](https://journalismcourses.org/courses/DE0618/Visual-vocabulary.pdf)
