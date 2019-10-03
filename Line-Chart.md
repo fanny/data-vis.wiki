@@ -1,3 +1,5 @@
+### Gráficos de Linha
+
 Gráficos de Linha são bastante utilizados quando deseja-se fazer comparativos ao longo de um período de tempo. Você consegue analisar picos/tendências.  
 
 **Recomendacões:**
@@ -8,3 +10,9 @@ Gráficos de Linha são bastante utilizados quando deseja-se fazer comparativos 
 - Não colocar muitas cores, pra não causar confusão  
 
 **Quando não usar:** Quando o comparativo não é em relacao ao tempo, é preferível o uso de gráfico de barras
+
+### Referências
+
+- [DataViz Catalogue - LineChart](https://datavizcatalogue.com/methods/line_graph.html)
+- [IBMVis - LineChart](https://www.ibm.com/design/v1/language/experience/data-visualization/chart-models/linechart/)
+- [VisualizationUniverse - LineChart](http://visualizationuniverse.com/charts/line-chart)
