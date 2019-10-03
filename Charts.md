@@ -1,3 +1,10 @@
+
+### Scatter
+Os gráficos de bolinhas(scatterplot) são úteis quando precisamos analisar como duas variavéis se relacionam, qual o padrão. Esse gráfico é muito comum para análise de correlacoes, por exemplo.
+
+
+
+
 ### Gráficos de Linha
 
 Gráficos de Linha são bastante utilizados quando deseja-se fazer comparativos ao longo de um período de tempo. Você consegue analisar picos/tendências.  
