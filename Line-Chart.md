@@ -4,7 +4,7 @@ Gráficos de Linha são bastante utilizados quando deseja-se fazer comparativos 
 
 **Recomendacões:**
 - Criar labels para os pontos
-- Se existem várias linhas, talvez seja útil destacar alguma
+- Se existem várias linhas, talvez seja útil destacar alguma, atraves de coloracao
 
 **Pitfalls**:
 - Não colocar muitas cores, pra não causar confusão  
