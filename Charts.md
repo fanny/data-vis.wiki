@@ -16,7 +16,7 @@ Gráficos de Linha são bastante utilizados quando deseja-se fazer comparativos 
 **Pitfalls**:
 - Não colocar muitas cores, pra não causar confusão  
 
-**Quando não usar:** Quando o comparativo não é em relacao ao tempo, é preferível o uso de gráfico de barras
+**Quando não usar:** Quando o comparativo não é em relação ao tempo, é preferível o uso de gráfico de barras
 
 ### Referências
 
